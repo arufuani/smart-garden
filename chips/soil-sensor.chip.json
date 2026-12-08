@@ -1,0 +1,8 @@
+{
+  "name": "Soil Moisture Sensor",
+  "author": "Rofi Alfani Aziz",
+  "pins": ["VCC", "GND", "AO", "DO"],
+  "controls": [
+    { "id": "moisture", "label": "Kelembapan tanah (%)", "type": "range", "min": 0, "max": 100, "step": 1 }
+  ]
+}

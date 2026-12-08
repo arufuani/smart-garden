@@ -1,0 +1,8 @@
+{
+  "name": "Flow Sensor YF-S201",
+  "author": "Rofi Alfani Aziz",
+  "pins": ["VCC", "GND", "OUT", "EN"],
+  "controls": [
+    { "id": "flow", "label": "Aliran air (L/menit)", "type": "range", "min": 0, "max": 30, "step": 0.5 }
+  ]
+}
